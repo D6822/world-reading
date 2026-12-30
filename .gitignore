@@ -1,0 +1,22 @@
+#environment
+.venv/
+venv/
+
+.vscode/
+
+#streamlit secrets
+.streamlit/secrets.toml
+
+#data
+books.db
+books.csv
+
+#key
+*.json
+
+#Python cache
+__pycache__/
+*.pyc
+
+# Mac system files
+.DS_Store

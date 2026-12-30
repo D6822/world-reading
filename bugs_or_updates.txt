@@ -1,0 +1,2 @@
+Map:
+1. Introduce reader-specific colouring
